@@ -1,0 +1,4 @@
+// Este es un comentario
+char letra = 'A';
+string nombre = "Gloribelys";
+double pi = 3.1416;
